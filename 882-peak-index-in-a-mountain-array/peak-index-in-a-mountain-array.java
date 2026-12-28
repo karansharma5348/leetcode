@@ -5,10 +5,10 @@ class Solution {
         int ans = 0;
         while(low <= high){
             int mid = (low+high)/2;
-            if(arr[mid] > arr[mid-1]){
-                low = low + 1;
+            if(arr[mid] < arr[mid+1]){
+                low = mid + 1;
             }else{
-                ans = mid-1;
+                ans = mid;
                 high = high-1;
             }
         }
